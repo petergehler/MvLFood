@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-23T14:46:44.414Z",
-  "week": "2026-W48",
+  "updatedAt": "2026-11-30T07:05:05.364Z",
+  "week": "2026-W49",
   "sources": {
     "hungry-elk": {
       "name": "The Hungry Elk",
       "shortName": "HE",
       "kind": "restaurant",
       "url": "https://stollsteimer.de/restaurants/the-hungry-elk/",
-      "menuUrl": "https://stollsteimer.de/easy-pdf-restaurant-menu/menu-files/menu-thehungryelk.pdf?cb=9337",
+      "menuUrl": "https://stollsteimer.de/easy-pdf-restaurant-menu/menu-files/menu-thehungryelk.pdf?cb=75180",
       "logo": "data/images/logos/hungry-elk-logo.png",
       "openingHours": {
         "days": [
@@ -248,17 +248,29 @@
   ],
   "days": [
     {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "label": "Mon",
-      "fullLabel": "Monday, November 23",
+      "fullLabel": "Monday, November 30",
       "items": [
         {
           "source": "hungry-elk",
           "category": "Salatbowl",
-          "diet": "meat",
-          "title": "Crispy Chicken Bowl",
-          "description": "Hähnchenbrust in Cornflakespanade l Krautsalat l Kichererbsen l gelber Reis l Knoblauchsoße l Gewürzgurken",
-          "price": "Int 7.50 / Ext 9.50",
+          "diet": "vegetarian",
+          "title": "Greek Power Bowl",
+          "description": "Reissalat l Weißkraut l Tomaten l Gurken l Fetakäse l milde Peperoni l Tzatziki l Kräuterbaguette",
+          "price": "Int 6.70 / Ext 8.70",
+          "allergens": [
+            "AW",
+            "B"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Pizza & Pasta",
+          "diet": "vegetarian",
+          "title": "Vegetarische Tortellini",
+          "description": "Erbsen l Tomatenwürfel l Tomaten-Sahne-Soße l Parmesan",
+          "price": "Int 6.90 / Ext 8.90",
           "allergens": [
             "AW",
             "B",
@@ -269,25 +281,11 @@
         },
         {
           "source": "hungry-elk",
-          "category": "Pizza & Pasta",
-          "diet": "vegan",
-          "title": "Vegane Penne al Arrabiata",
-          "description": "scharfe Tomatensoße l Gemüsebrunoise l wahlweise mit Parmesan",
-          "price": "Int 6.50 / Ext 8.50",
-          "allergens": [
-            "AW",
-            "B",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
           "category": "Region",
           "diet": "meat",
-          "title": "Rindergeschnetzeltes",
-          "description": "Stroganoff Schmand l Champignons l Essiggurken l Bandnudeln",
-          "price": "Int 8.90 / Ext 10.90",
+          "title": "Schwäbischer Klassiker",
+          "description": "1 Paar Saiten l Linsen l Gemüsewürfel l Spätzle",
+          "price": "Int 8.50 / Ext 10.50",
           "allergens": [
             "AW",
             "B",
@@ -300,12 +298,13 @@
           "source": "hungry-elk",
           "category": "Street Food",
           "diet": "vegetarian",
-          "title": "knusprige Kartoffel-Frischkäse-Taschen",
-          "description": "mediterraner Gemüsesalat mit Paprika l Tomaten l Gurken l Frühlingszwiebel l Oliven l Tzatziki kleines Salatbouqet",
-          "price": "Int 6.50 / Ext 8.50",
+          "title": "Schafskäse aus dem Ofen",
+          "description": "Ratatouille Gemüse l Kartoffelwürfel l Kräuterpesto l Baguette",
+          "price": "Int 6.90 / Ext 8.90",
           "allergens": [
             "AW",
             "B",
+            "F",
             "G",
             "J"
           ]
@@ -323,23 +322,26 @@
           "source": "mph",
           "category": "Main",
           "diet": "meat",
-          "title": "Cevapcici vom Schwein und Rind mit Ajvar und roten Zwiebeln",
+          "title": "Thailändische Chicken Cashew Pfanne mit frischem Gemüse",
           "description": "",
-          "price": "1.49€/100g",
+          "price": "1.56€/100g",
           "allergens": [
-            "a1",
-            "c"
+            "f",
+            "h4",
+            "i"
           ]
         },
         {
           "source": "mph",
           "category": "Vegan/Veggie",
           "diet": "vegan",
-          "title": "Gebratene Asia Nudeln mit Wok Gemüse",
+          "title": "Gemüse Frikadellen mit rote Beete Hummus",
           "description": "",
           "price": "1.39€/100g",
           "allergens": [
-            "f"
+            "a1",
+            "i",
+            "k"
           ]
         },
         {
@@ -415,23 +417,20 @@
       ]
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "label": "Tue",
-      "fullLabel": "Tuesday, November 24",
+      "fullLabel": "Tuesday, December 1",
       "items": [
         {
           "source": "hungry-elk",
           "category": "Salatbowl",
-          "diet": "meat",
-          "title": "Crispy Chicken Bowl",
-          "description": "Hähnchenbrust in Cornflakespanade l Krautsalat l Kichererbsen l gelber Reis l Knoblauchsoße l Gewürzgurken",
-          "price": "Int 7.50 / Ext 9.50",
+          "diet": "vegetarian",
+          "title": "Greek Power Bowl",
+          "description": "Reissalat l Weißkraut l Tomaten l Gurken l Fetakäse l milde Peperoni l Tzatziki l Kräuterbaguette",
+          "price": "Int 6.70 / Ext 8.70",
           "allergens": [
             "AW",
-            "B",
-            "F",
-            "G",
-            "J"
+            "B"
           ]
         },
         {
@@ -439,8 +438,8 @@
           "category": "Pizza & Pasta",
           "diet": "vegetarian",
           "title": "Vegetarische Pizza",
-          "description": "Brokkoli l Schafskäse l Rote Zwiebel l geriebener Käse",
-          "price": "Int 7.20 / Ext 9.20",
+          "description": "Tomate l Zucchini l Peperoni l Oliven l Parmesancreme",
+          "price": "Int 7.50 / Ext 9.50",
           "allergens": [
             "AW",
             "B",
@@ -451,343 +450,8 @@
           "source": "hungry-elk",
           "category": "Region",
           "diet": "meat",
-          "title": "Rindergeschnetzeltes",
-          "description": "Stroganoff Schmand l Champignons l Essiggurken l Bandnudeln",
-          "price": "Int 8.90 / Ext 10.90",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Street Food",
-          "diet": "meat",
-          "title": "Mexican Burrito",
-          "description": "Rinderhack l Reis l Mais l Bohnen l Paprika l Guacamole l kleines Salatbouqet",
-          "price": "Int 8.90 / Ext 10.90",
-          "allergens": [
-            "AW",
-            "B",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "mph",
-          "category": "Quick & Easy",
-          "diet": "vegan",
-          "title": "Vegane Herbst Bowl",
-          "description": ": mit Quinoa, gebackenen Kürbisspalten, Feldsalat, Rote Beete, Aprikosen, Granatapfelkernen",
-          "price": "7.50€",
-          "allergens": []
-        },
-        {
-          "source": "mph",
-          "category": "Main",
-          "diet": "meat",
-          "title": "Pikantes Rindergulasch „Ungarische Art“ mit Paprikastreifen",
-          "description": "",
-          "price": "1.56€/100g",
-          "allergens": [
-            "20",
-            "i"
-          ]
-        },
-        {
-          "source": "mph",
-          "category": "Vegan/Veggie",
-          "diet": "vegetarian",
-          "title": "Kartoffel-Kürbis Auflauf mit herzhaftem Käse überbacken",
-          "description": "",
-          "price": "1.43€/100g",
-          "allergens": [
-            "g"
-          ]
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Pita",
-          "diet": "meat",
-          "diets": [
-            "meat",
-            "fish",
-            "vegetarian"
-          ],
-          "title": "Pita Gyros/Veggie/Halloumi/...",
-          "description": "Pita sandwiches with gyros, souvlaki, bifteki, calamari, veggie, halloumi or meatless souvlaki.",
-          "price": "6.50-7.90",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "d"
-          ]
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Lunch Box",
-          "diet": "meat",
-          "title": "Lunch Box Meat",
-          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with souvlaki chicken, souvlaki pork, gyros or bifteki.",
-          "price": "9.90 / Deluxe 11.90",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G"
-          ]
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Lunch Box",
-          "diet": "vegetarian",
-          "title": "Lunch Box Veggie",
-          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with halloumi or grilled veggies.",
-          "price": "9.90 / Deluxe 11.90",
-          "allergens": [
-            "AW",
-            "B"
-          ]
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Lunch Box",
-          "diet": "fish",
-          "title": "Lunch Box Fish",
-          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with calamari.",
-          "price": "9.90 / Deluxe 11.90",
-          "allergens": [
-            "AW",
-            "F",
-            "d"
-          ]
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Salad",
-          "diet": "vegetarian",
-          "title": "Choriatiki",
-          "description": "Greek farmer salad.",
-          "price": "10.90",
-          "allergens": [
-            "B"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "label": "Wed",
-      "fullLabel": "Wednesday, November 25",
-      "items": [
-        {
-          "source": "hungry-elk",
-          "category": "Salatbowl",
-          "diet": "vegetarian",
-          "title": "Vegane Indische Bowl",
-          "description": "knusprig frittierte Samosa l Zwiebel-Tomaten-Gurkensalat l grüner Salat l Raita (indischer Joghurt-Minz-Dip) l Naan-Brot",
-          "price": "Int 6.30 / Ext 8.30",
-          "allergens": [
-            "AG",
-            "AW",
-            "G",
-            "I",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Pizza & Pasta",
-          "diet": "vegan",
-          "title": "Asiatisches Blumenkohlcurry",
-          "description": "Kokos-Curry-Soße l Karottenstreifen l Blumenkohl l Erbsen l Basmati Reis l Sprossen l geröstete Nüsse",
-          "price": "Int 6.70 / Ext 8.70",
-          "allergens": [
-            "H",
-            "I",
-            "J",
-            "KK",
-            "KM"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Region",
-          "diet": "vegetarian",
-          "title": "Bunte Pesto Nudeln",
-          "description": "getrocknete Tomaten l Kichererbsen l Spinat l Parmesan",
-          "price": "Int 6.50 / Ext 8.50",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Street Food",
-          "diet": "meat",
-          "title": "Saftiger Bacon-Cheese-Burger",
-          "description": "Rinderpatty l Lollo Rosso l Tomate l Gurke l eingelegte Zwiebel l Barbecuedip l Pommes frites",
-          "price": "Int 10.80 / Ext 12.80",
-          "allergens": [
-            "AW",
-            "B",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "mph",
-          "category": "Quick & Easy",
-          "diet": "meat",
-          "title": "Tagesessen",
-          "description": "",
-          "price": "",
-          "allergens": []
-        },
-        {
-          "source": "mph",
-          "category": "Main",
-          "diet": "meat",
-          "title": "Hähnchenstreifen in Süß-sauer Soße mit Ananas und Bambussprossen",
-          "description": "",
-          "price": "1.56€/100g",
-          "allergens": [
-            "f",
-            "k",
-            "i"
-          ]
-        },
-        {
-          "source": "mph",
-          "category": "Vegan/Veggie",
-          "diet": "vegan",
-          "title": "Linsencurry mit Kürbis und Süßkartoffeln",
-          "description": "",
-          "price": "1.39€/100g",
-          "allergens": []
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Pita",
-          "diet": "meat",
-          "diets": [
-            "meat",
-            "fish",
-            "vegetarian"
-          ],
-          "title": "Pita Gyros/Veggie/Halloumi/...",
-          "description": "Pita sandwiches with gyros, souvlaki, bifteki, calamari, veggie, halloumi or meatless souvlaki.",
-          "price": "6.50-7.90",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "d"
-          ]
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Lunch Box",
-          "diet": "meat",
-          "title": "Lunch Box Meat",
-          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with souvlaki chicken, souvlaki pork, gyros or bifteki.",
-          "price": "9.90 / Deluxe 11.90",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G"
-          ]
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Lunch Box",
-          "diet": "vegetarian",
-          "title": "Lunch Box Veggie",
-          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with halloumi or grilled veggies.",
-          "price": "9.90 / Deluxe 11.90",
-          "allergens": [
-            "AW",
-            "B"
-          ]
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Lunch Box",
-          "diet": "fish",
-          "title": "Lunch Box Fish",
-          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with calamari.",
-          "price": "9.90 / Deluxe 11.90",
-          "allergens": [
-            "AW",
-            "F",
-            "d"
-          ]
-        },
-        {
-          "source": "yellow-donkey",
-          "category": "Salad",
-          "diet": "vegetarian",
-          "title": "Choriatiki",
-          "description": "Greek farmer salad.",
-          "price": "10.90",
-          "allergens": [
-            "B"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "label": "Thu",
-      "fullLabel": "Thursday, November 26",
-      "items": [
-        {
-          "source": "hungry-elk",
-          "category": "Salatbowl",
-          "diet": "vegetarian",
-          "title": "Vegane Indische Bowl",
-          "description": "knusprig frittierte Samosa l Zwiebel-Tomaten-Gurkensalat l grüner Salat l Raita (indischer Joghurt-Minz-Dip) l Naan-Brot",
-          "price": "Int 6.30 / Ext 8.30",
-          "allergens": [
-            "AG",
-            "AW",
-            "G",
-            "I",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Pizza & Pasta",
-          "diet": "vegan",
-          "title": "Asiatisches Blumenkohlcurry",
-          "description": "Kokos-Curry-Soße l Karottenstreifen l Blumenkohl l Erbsen l Basmati Reis l Sprossen l geröstete Nüsse",
-          "price": "Int 6.70 / Ext 8.70",
-          "allergens": [
-            "H",
-            "I",
-            "J",
-            "KK",
-            "KM"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Region",
-          "diet": "meat",
-          "title": "Ofenfrischer Schweinebraten l",
-          "description": "Bratensoße l buntes Gemüse l kleine Ofenkartoffeln",
+          "title": "Schwäbischer Klassiker",
+          "description": "1 Paar Saiten l Linsen l Gemüsewürfel l Spätzle",
           "price": "Int 8.50 / Ext 10.50",
           "allergens": [
             "AW",
@@ -801,52 +465,52 @@
           "source": "hungry-elk",
           "category": "Street Food",
           "diet": "meat",
-          "title": "Cordon Bleu vom Hähnchen",
-          "description": "Champignons-Rahm-Soße l Spätzle l Karottengemüse",
+          "title": "Knuspriges Pollo Fino",
+          "description": "gelber Reis l Chinakohl l Wok Gemüse l Sweet Chilli Soße l Sprossen l geröstete Nüsse",
           "price": "Int 8.90 / Ext 10.90",
           "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
+            "H",
+            "I",
+            "J",
+            "KK",
+            "KM"
           ]
         },
         {
           "source": "mph",
           "category": "Quick & Easy",
-          "diet": "meat",
-          "title": "Texico-Burger",
-          "description": ": Beef Patty, gebratener Speck, Salat, Tomate, rauchige BBQ Soße, Cheddar, Tortilla Chips & Salsa",
-          "price": "8.50€",
+          "diet": "vegan",
+          "title": "Vegane Dinkel Bowl",
+          "description": ": Dinkelkörner, Babyspinat, Kürbis, Kirschtomaten, Kichererbsen und Zucchini, dazu Sesamdressing",
+          "price": "7.50€",
           "allergens": [
             "a1",
-            "g"
+            "k",
+            "f"
           ]
         },
         {
           "source": "mph",
           "category": "Main",
           "diet": "meat",
-          "title": "Indisches Lammcurry mit Karotten & Tomaten",
+          "title": "Rahmgulasch vom Schwein mit Waldpilzen",
           "description": "",
-          "price": "1.56€/100g",
+          "price": "1.49€/100g",
           "allergens": [
-            "i",
-            "g"
+            "g",
+            "i"
           ]
         },
         {
           "source": "mph",
           "category": "Vegan/Veggie",
           "diet": "vegan",
-          "title": "Gebratene Schupfnudeln mit Ofengemüse und Soja Dipp",
+          "title": "Veganes Kokos-Risotto mit Hokkaido Kürbis, Spinat, Maronen, Kürbiskernen",
           "description": "",
           "price": "1.43€/100g",
           "allergens": [
-            "a1",
             "i",
-            "f"
+            "20"
           ]
         },
         {
@@ -918,50 +582,63 @@
           "allergens": [
             "B"
           ]
-        },
-        {
-          "source": "apoteka",
-          "category": "Coffee & Cake",
-          "diet": "vegetarian",
-          "title": "Cakes and Sweets",
-          "description": "A changing selection of cakes and sweet treats from Apoteka.",
-          "price": "",
-          "allergens": []
         }
       ]
     },
     {
-      "date": "2026-11-27",
-      "label": "Fri",
-      "fullLabel": "Friday, November 27",
+      "date": "2026-12-02",
+      "label": "Wed",
+      "fullLabel": "Wednesday, December 2",
       "items": [
         {
           "source": "hungry-elk",
+          "category": "Salatbowl",
+          "diet": "meat",
+          "title": "Italy Bowl",
+          "description": "hausgemachter Nudelsalat l Antipasti Gemüse l Mozzarella l Croutons l Hähnchenbrust l Rucola l Italian Dressing",
+          "price": "Int 7.20 / Ext 9.20",
+          "allergens": [
+            "AW"
+          ]
+        },
+        {
+          "source": "hungry-elk",
           "category": "Pizza & Pasta",
-          "diet": "vegetarian",
-          "title": "Gebratene Gnocchi",
-          "description": "Paprika-Zucchini-Gemüse l tomatisiert l Parmesan l kleiner Beilagensalat",
+          "diet": "vegan",
+          "title": "Veganes Linsencurry",
+          "description": "Rote Linsen l Kokos-Curry-Soße l Wok Gemüse l Bambussprossen Basmati Reis",
           "price": "Int 6.70 / Ext 8.70",
           "allergens": [
-            "AW",
-            "B",
-            "F",
+            "H",
+            "I",
             "J"
           ]
         },
         {
           "source": "hungry-elk",
           "category": "Region",
-          "diet": "fish",
-          "title": "Paniertes Seelachsfilet",
-          "description": "Kartoffel-Gurken-Salat l Remoulade l kleines Salatbouquet",
-          "price": "Int 8.90 / Ext 10.90",
+          "diet": "vegetarian",
+          "title": "Spinat-Käse-Knödel",
+          "description": "Waldpilz-Sahne-Soße l Bergkäse Gemüsestreifen",
+          "price": "Int 6.90 / Ext 8.90",
           "allergens": [
             "AW",
             "B",
             "F",
             "G",
             "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Street Food",
+          "diet": "meat",
+          "title": "Saftiger Cheeseburger",
+          "description": "Rinder Patty l Cheddar l Salat l Tomate l Gurke l Pikanter Käse-Dip l Curly Fries",
+          "price": "Int 10.20 / Ext 12.20",
+          "allergens": [
+            "AW",
+            "B"
           ]
         },
         {
@@ -976,13 +653,181 @@
         {
           "source": "mph",
           "category": "Main",
-          "diet": "fish",
-          "title": "Überbackenes Rotbarschfilet mit Kräuterkruste",
+          "diet": "meat",
+          "title": "Hackfleisch nach Bologneser Art mit Gemüsewürfeln in pikanter Tomatensoße dazu Grano Padano",
           "description": "",
           "price": "1.56€/100g",
           "allergens": [
-            "d",
+            "i",
+            "g"
+          ]
+        },
+        {
+          "source": "mph",
+          "category": "Vegan/Veggie",
+          "diet": "vegetarian",
+          "title": "Cremige Spinat-Käse Spätzle mit Röstzwiebeln",
+          "description": "",
+          "price": "1.39€/100g",
+          "allergens": [
             "a1",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Pita",
+          "diet": "meat",
+          "diets": [
+            "meat",
+            "fish",
+            "vegetarian"
+          ],
+          "title": "Pita Gyros/Veggie/Halloumi/...",
+          "description": "Pita sandwiches with gyros, souvlaki, bifteki, calamari, veggie, halloumi or meatless souvlaki.",
+          "price": "6.50-7.90",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "d"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Lunch Box",
+          "diet": "meat",
+          "title": "Lunch Box Meat",
+          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with souvlaki chicken, souvlaki pork, gyros or bifteki.",
+          "price": "9.90 / Deluxe 11.90",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Lunch Box",
+          "diet": "vegetarian",
+          "title": "Lunch Box Veggie",
+          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with halloumi or grilled veggies.",
+          "price": "9.90 / Deluxe 11.90",
+          "allergens": [
+            "AW",
+            "B"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Lunch Box",
+          "diet": "fish",
+          "title": "Lunch Box Fish",
+          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with calamari.",
+          "price": "9.90 / Deluxe 11.90",
+          "allergens": [
+            "AW",
+            "F",
+            "d"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Salad",
+          "diet": "vegetarian",
+          "title": "Choriatiki",
+          "description": "Greek farmer salad.",
+          "price": "10.90",
+          "allergens": [
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "label": "Thu",
+      "fullLabel": "Thursday, December 3",
+      "items": [
+        {
+          "source": "hungry-elk",
+          "category": "Salatbowl",
+          "diet": "meat",
+          "title": "Italy Bowl",
+          "description": "hausgemachter Nudelsalat l Antipasti Gemüse l Mozzarella l Croutons l Hähnchenbrust l Rucola l Italian Dressing",
+          "price": "Int 7.20 / Ext 9.20",
+          "allergens": [
+            "AW"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Pizza & Pasta",
+          "diet": "meat",
+          "title": "Fruchtige Pasta",
+          "description": "Rinderhackfleisch l Paprika l l Zucchini l Mais l Farfalle l Parmesan",
+          "price": "Int 8.50 / Ext 10.50",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Region",
+          "diet": "vegetarian",
+          "title": "Spinat-Käse-Knödel",
+          "description": "l Waldpilz-Sahne-Soße l Bergkäse l Gemüsestreifen",
+          "price": "Int 6.90 / Ext 8.90",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Street Food",
+          "diet": "meat",
+          "title": "Paniertes Schweineschnitzel",
+          "description": "Kartoffel-Gurken-Salat l kleines Salatbouqet",
+          "price": "Int 8.90 / Ext 10.90",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "mph",
+          "category": "Quick & Easy",
+          "diet": "meat",
+          "title": "Crunchy Chicken Burger",
+          "description": ": Eisbergsalat Tomate, Gurke, Wasabi-Schmand dazu Kartoffel Wedges",
+          "price": "8.50€",
+          "allergens": [
+            "a1",
+            "c",
+            "g"
+          ]
+        },
+        {
+          "source": "mph",
+          "category": "Main",
+          "diet": "meat",
+          "title": "Gebratenes Putensteak mit Tomate und Mozzarella überbacken dazu Tomatensoße",
+          "description": "",
+          "price": "1.56€/100g",
+          "allergens": [
+            "i",
             "g"
           ]
         },
@@ -990,11 +835,10 @@
           "source": "mph",
           "category": "Vegan/Veggie",
           "diet": "vegan",
-          "title": "Indische Pakora",
-          "description": ": Gebackenes Gemüse in Kichererbsenmehl Teig mit Mango Chutney",
-          "price": "1.43€/100g",
+          "title": "Gebratener Reis mit Chinakohl, Pak Choi und Kirschtomaten",
+          "description": "",
+          "price": "1.39€/100g",
           "allergens": [
-            "a1",
             "f",
             "i"
           ]
@@ -1081,9 +925,172 @@
       ]
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-12-04",
+      "label": "Fri",
+      "fullLabel": "Friday, December 4",
+      "items": [
+        {
+          "source": "hungry-elk",
+          "category": "Salatbowl",
+          "diet": "meat",
+          "title": "Tagesbowl siehe Aushang",
+          "description": "",
+          "price": "",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Pizza & Pasta",
+          "diet": "vegetarian",
+          "title": "Gefüllte Paprika mit Tomatenreis",
+          "description": "Ratatouille Gemüse l Kräuterschmand",
+          "price": "Int 6.70 / Ext 8.70",
+          "allergens": [
+            "B",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Region",
+          "diet": "fish",
+          "title": "Hausgemachte Lachslasagne",
+          "description": "Dill-Zitronen-Soße l Tomatenwürfel l Karottenwürfel l Parmesan l kleiner Beilagensalat",
+          "price": "Int 8.90 / Ext 10.90",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "mph",
+          "category": "Quick & Easy",
+          "diet": "meat",
+          "title": "Tagesessen",
+          "description": "",
+          "price": "",
+          "allergens": []
+        },
+        {
+          "source": "mph",
+          "category": "Main",
+          "diet": "fish",
+          "title": "Paniertes Seelachsfilet mit hausgemachter Sauce Tatar",
+          "description": "",
+          "price": "1.56€/100g",
+          "allergens": [
+            "c",
+            "a1",
+            "g"
+          ]
+        },
+        {
+          "source": "mph",
+          "category": "Vegan/Veggie",
+          "diet": "vegan",
+          "title": "Alu Goobi - Indisches Kartoffel-Blumenkohl-Curry",
+          "description": "",
+          "price": "1.43€/100g",
+          "allergens": [
+            "k",
+            "f"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Pita",
+          "diet": "meat",
+          "diets": [
+            "meat",
+            "fish",
+            "vegetarian"
+          ],
+          "title": "Pita Gyros/Veggie/Halloumi/...",
+          "description": "Pita sandwiches with gyros, souvlaki, bifteki, calamari, veggie, halloumi or meatless souvlaki.",
+          "price": "6.50-7.90",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "d"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Lunch Box",
+          "diet": "meat",
+          "title": "Lunch Box Meat",
+          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with souvlaki chicken, souvlaki pork, gyros or bifteki.",
+          "price": "9.90 / Deluxe 11.90",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Lunch Box",
+          "diet": "vegetarian",
+          "title": "Lunch Box Veggie",
+          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with halloumi or grilled veggies.",
+          "price": "9.90 / Deluxe 11.90",
+          "allergens": [
+            "AW",
+            "B"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Lunch Box",
+          "diet": "fish",
+          "title": "Lunch Box Fish",
+          "description": "Choose a base of rice, couscous, salad, veggies or pita bread with calamari.",
+          "price": "9.90 / Deluxe 11.90",
+          "allergens": [
+            "AW",
+            "F",
+            "d"
+          ]
+        },
+        {
+          "source": "yellow-donkey",
+          "category": "Salad",
+          "diet": "vegetarian",
+          "title": "Choriatiki",
+          "description": "Greek farmer salad.",
+          "price": "10.90",
+          "allergens": [
+            "B"
+          ]
+        },
+        {
+          "source": "apoteka",
+          "category": "Coffee & Cake",
+          "diet": "vegetarian",
+          "title": "Cakes and Sweets",
+          "description": "A changing selection of cakes and sweet treats from Apoteka.",
+          "price": "",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
       "label": "Sat",
-      "fullLabel": "Saturday, November 28",
+      "fullLabel": "Saturday, December 5",
       "items": [
         {
           "source": "apoteka",
@@ -1118,7 +1125,7 @@
         {
           "source": "apoteka",
           "category": "Brunch",
-          "diet": "vegetarian",
+          "diet": "vegan",
           "title": "Chickpea Pancakes (gf)",
           "description": "Chickpea pancakes with lemon-herb hummus, grilled asparagus, fresh strawberries, microgreens and toasted almond flakes.",
           "price": "",
@@ -1139,7 +1146,7 @@
         {
           "source": "apoteka",
           "category": "Brunch",
-          "diet": "vegetarian",
+          "diet": "vegan",
           "title": "Crispy Miso-Lemon Polenta",
           "description": "Crispy miso-lemon polenta with roasted pointed cabbage, pickled radishes, pomegranate and chili oil.",
           "price": "",
@@ -1160,7 +1167,7 @@
         {
           "source": "apoteka",
           "category": "Brunch",
-          "diet": "vegetarian",
+          "diet": "vegan",
           "title": "Cardamom Porridge",
           "description": "Cardamom porridge with rhubarb-strawberry compote and crunchy gluten-free granola.",
           "price": "",
@@ -1181,9 +1188,9 @@
       ]
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "label": "Sun",
-      "fullLabel": "Sunday, November 29",
+      "fullLabel": "Sunday, December 6",
       "items": [
         {
           "source": "apoteka",
@@ -1218,7 +1225,7 @@
         {
           "source": "apoteka",
           "category": "Brunch",
-          "diet": "vegetarian",
+          "diet": "vegan",
           "title": "Chickpea Pancakes (gf)",
           "description": "Chickpea pancakes with lemon-herb hummus, grilled asparagus, fresh strawberries, microgreens and toasted almond flakes.",
           "price": "",
@@ -1239,7 +1246,7 @@
         {
           "source": "apoteka",
           "category": "Brunch",
-          "diet": "vegetarian",
+          "diet": "vegan",
           "title": "Crispy Miso-Lemon Polenta",
           "description": "Crispy miso-lemon polenta with roasted pointed cabbage, pickled radishes, pomegranate and chili oil.",
           "price": "",
@@ -1260,7 +1267,7 @@
         {
           "source": "apoteka",
           "category": "Brunch",
-          "diet": "vegetarian",
+          "diet": "vegan",
           "title": "Cardamom Porridge",
           "description": "Cardamom porridge with rhubarb-strawberry compote and crunchy gluten-free granola.",
           "price": "",
