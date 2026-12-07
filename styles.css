@@ -380,3 +380,19 @@ main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.menu-unavailable {
+  border: 1px dashed #a77821;
+  background: #fff8e8;
+}
+
+.menu-unavailable-label {
+  color: #705017;
+  font-weight: 700;
+  margin: 0;
+}
+
+.menu-unavailable a {
+  color: var(--accent, #184c3b);
+  font-weight: 600;
+}

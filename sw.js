@@ -1,9 +1,10 @@
-const cacheName = "mvlfood-v51";
+const cacheName = "mvlfood-v52-menu-availability";
 const appShell = [
   "./",
   "index.html",
   "styles.css",
   "app.js",
+  "menu-availability.js",
   "manifest.webmanifest",
   "icons/favicon-32.png",
   "icons/apple-touch-icon.png",

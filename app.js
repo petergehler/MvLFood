@@ -1,3 +1,5 @@
+import { unavailableMenuSources } from "./menu-availability.js";
+
 const state = {
   feed: null,
   todayDate: selectedDateFromUrl(),
@@ -47,6 +49,10 @@ const translations = {
     noMatchesForDate: "No matching food options for this date.",
     noMenu: "No menu listed for today.",
     noMenuForDate: "No menu listed for this date.",
+    menuUnavailable: "Current menu unavailable",
+    scheduledHours: "Scheduled opening hours: {hours}",
+    menuUnavailableDetail: "We could not load a menu for this date. The restaurant may still be serving food.",
+    restaurantWebsite: "Restaurant website",
     closedNow: "Closed",
     opensAt: "Opens {time}",
     diets: {
@@ -93,6 +99,10 @@ const translations = {
     noMatchesForDate: "Keine passenden Angebote für dieses Datum.",
     noMenu: "Für heute ist kein Menü eingetragen.",
     noMenuForDate: "Für dieses Datum ist kein Menü eingetragen.",
+    menuUnavailable: "Aktueller Speiseplan nicht verfügbar",
+    scheduledHours: "Reguläre Öffnungszeiten: {hours}",
+    menuUnavailableDetail: "Für dieses Datum konnten wir keinen Speiseplan laden. Das Restaurant bietet möglicherweise trotzdem Essen an.",
+    restaurantWebsite: "Restaurant-Webseite",
     closedNow: "Geschlossen",
     opensAt: "Öffnet {time}",
     diets: {
@@ -139,6 +149,10 @@ const translations = {
     noMatchesForDate: "Für des Datum gibt's nix Passends.",
     noMenu: "Für heit isch koi Menü drin.",
     noMenuForDate: "Für des Datum isch koi Menü drin.",
+    menuUnavailable: "Aktueller Speiseplan fehlt",
+    scheduledHours: "Regulär offen: {hours}",
+    menuUnavailableDetail: "Für den Dag hend mir koin Speiseplan lade könne. Im Restaurant gibt’s vielleicht trotzdem ebbes zum Essa.",
+    restaurantWebsite: "Restaurant-Webseit",
     closedNow: "Zua",
     opensAt: "Macht {time} uff",
     diets: {
@@ -1968,9 +1982,11 @@ function allergenGroups() {
 function renderMenu() {
   const selectedDay = state.feed.days.find((day) => day.date === state.todayDate);
   const items = selectedDay ? selectedDay.items.filter(keepItem) : [];
+  const unavailable = unavailableMenuSources(state.feed, state.todayDate, state.selectedSources);
   nodes.menuList.innerHTML = "";
+  for (const entry of unavailable) nodes.menuList.append(renderUnavailableMenu(entry));
 
-  if (!items.length) {
+  if (!items.length && !unavailable.length) {
     nodes.menuList.innerHTML = selectedDay
       ? `<div class="empty-state">${t(state.hasDateOverride ? "noMatchesForDate" : "noMatches")}</div>`
       : `<div class="empty-state">${t(state.hasDateOverride ? "noMenuForDate" : "noMenu")}</div>`;
@@ -1980,6 +1996,32 @@ function renderMenu() {
   for (const item of items) {
     nodes.menuList.append(renderItem(item));
   }
+}
+
+function renderUnavailableMenu({ source, intervals }) {
+  const card = document.createElement("article");
+  card.className = "menu-item menu-unavailable";
+  const heading = document.createElement("h2");
+  heading.textContent = source.name;
+  const label = document.createElement("p");
+  label.className = "menu-unavailable-label";
+  label.textContent = t("menuUnavailable");
+  const hours = document.createElement("p");
+  hours.className = "description";
+  hours.textContent = t("scheduledHours").replace("{hours}", intervals.map(({ start, end }) => `${start}–${end}`).join(", "));
+  const detail = document.createElement("p");
+  detail.className = "description";
+  detail.textContent = t("menuUnavailableDetail");
+  card.append(heading, label, hours, detail);
+  if (source.url) {
+    const link = document.createElement("a");
+    link.href = source.url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = t("restaurantWebsite");
+    card.append(link);
+  }
+  return card;
 }
 
 function keepItem(item) {
