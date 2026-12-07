@@ -1,0 +1,21 @@
+{
+  "id": "gululu-2026-12-08-d5bfad28f9eb",
+  "source": "gululu",
+  "email": {
+    "messageId": "1a24fc92ae4cc072",
+    "messageIdHash": "d5bfad28f9eb",
+    "subject": "[MvL6] Gululu at MvL6🥢– Menu for Tuesday 08.Dec.2026",
+    "from": "GULULU lu via MvL6 <mvl6@listserv.uni-tuebingen.de>",
+    "receivedAt": "2026-12-07T07:00:00.000Z"
+  },
+  "service": {
+    "date": "2026-12-08",
+    "start": "",
+    "end": "",
+    "location": ""
+  },
+  "items": [],
+  "confidence": 0,
+  "needsReview": true,
+  "notes": "No menu details provided in the email."
+}
