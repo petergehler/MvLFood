@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T13:36:05.522Z",
-  "week": "2026-W50",
+  "updatedAt": "2026-12-14T11:27:27.126Z",
+  "week": "2026-W51",
   "sources": {
     "hungry-elk": {
       "name": "The Hungry Elk",
       "shortName": "HE",
       "kind": "restaurant",
       "url": "https://stollsteimer.de/restaurants/the-hungry-elk/",
-      "menuUrl": "https://stollsteimer.de/easy-pdf-restaurant-menu/menu-files/menu-thehungryelk.pdf?cb=13370",
+      "menuUrl": "https://stollsteimer.de/easy-pdf-restaurant-menu/menu-files/menu-thehungryelk.pdf?cb=12977",
       "logo": "data/images/logos/hungry-elk-logo.png",
       "openingHours": {
         "days": [
@@ -30,7 +30,7 @@
       "shortName": "MPH",
       "kind": "restaurant",
       "url": "https://www.mph.tuebingen.mpg.de/speiseplan",
-      "menuUrl": "https://www.mph.tuebingen.mpg.de/speiseplan",
+      "menuUrl": "https://www.mph.tuebingen.mpg.de/62251/KW-51-2026.pdf",
       "logo": "data/images/logos/max-planck-haus-logo.jpg",
       "openingHours": {
         "days": [
@@ -248,106 +248,38 @@
   ],
   "days": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "label": "Mon",
-      "fullLabel": "Monday, December 7",
+      "fullLabel": "Monday, December 14",
       "items": [
-        {
-          "source": "hungry-elk",
-          "category": "Salatbowl",
-          "diet": "vegan",
-          "title": "Falafel Tabouleh Salat",
-          "description": "Bulgur l Minze l Tomaten l Frühlingszwiebel l Tahindip l Chinakohl l Karottenstreifen l Falafelbällchen",
-          "price": "Int 6.90 / Ext 8.90",
-          "allergens": [
-            "AG",
-            "AW",
-            "G",
-            "H",
-            "I",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Pizza & Pasta",
-          "diet": "vegetarian",
-          "title": "Bunte Pasta",
-          "description": "Bandnudeln l Wirsing l Kichererbsen l Kirschtomaten l Lauch-Sahne-Soße l geröstete Kürbiskerne",
-          "price": "Int 6.70 / Ext 8.70",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Region",
-          "diet": "meat",
-          "title": "Curry Wurst Spezial",
-          "description": "hausgemachte Ketchup-Curry-Soße l Röstzwiebel l Krautsalat l French Fries",
-          "price": "Int 8.70 / Ext 10.70",
-          "allergens": [
-            "B",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Street Food",
-          "diet": "meat",
-          "title": "Saftiges Putengeschnetzeltes",
-          "description": "Rahmsoße l Champignons l Karottenwürfel l Lauch l Kräuterreis",
-          "price": "Int 8.70 / Ext 10.70",
-          "allergens": [
-            "B",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "mph",
-          "category": "Quick & Easy",
-          "diet": "vegetarian",
-          "title": "Tagesessen",
-          "description": "",
-          "price": "",
-          "allergens": []
-        },
         {
           "source": "mph",
           "category": "Main",
           "diet": "meat",
-          "title": "Schwäbische Linsen mit Wurzelgemüse und Saitenwurst",
-          "description": "",
-          "price": "1.49€/100g",
+          "title": "Hausgemachte Rinder-",
+          "description": "frikadellen mit herzhafter Paprika-Soße",
+          "price": "1.56€/100g",
           "allergens": [
-            "1",
-            "3",
-            "8",
             "i"
           ]
         },
         {
           "source": "mph",
           "category": "Vegan/Veggie",
-          "diet": "vegan",
-          "title": "Kichererbsenpfanne mit Auberginen und Blumenkohl",
-          "description": "",
-          "price": "1.38€/100g",
+          "diet": "vegetarian",
+          "title": "Käse-Spinat Tortellini in",
+          "description": "feiner Sahnesoße mit Mozzarella überbacken",
+          "price": "1.43€/100g",
           "allergens": [
-            "f",
-            "i"
+            "a1",
+            "g",
+            "c"
           ]
         },
         {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "meat",
+          "diet": "vegetarian",
           "diets": [
             "meat",
             "fish",
@@ -417,108 +349,37 @@
       ]
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "label": "Tue",
-      "fullLabel": "Tuesday, December 8",
+      "fullLabel": "Tuesday, December 15",
       "items": [
         {
-          "source": "hungry-elk",
-          "category": "Salatbowl",
-          "diet": "vegan",
-          "title": "Falafel Tabouleh Salat",
-          "description": "Bulgur l Minze l Tomaten l Frühlingszwiebel l Tahindip l Chinakohl l Karottenstreifen l Falafelbällchen",
-          "price": "Int 6.90 / Ext 8.90",
-          "allergens": [
-            "AG",
-            "AW",
-            "G",
-            "H",
-            "I",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Pizza & Pasta",
+          "source": "mph",
+          "category": "Main",
           "diet": "meat",
-          "title": "Ofenfrische Pizza",
-          "description": "Tomatensoße l Salami l Schinken l Champignons l Mais l Rote Zwiebel l Kräuterpesto l wahlweise vegetarisch",
-          "price": "Int 8.50 / Ext 10.50",
+          "title": "Hähnchengeschnetzeltes",
+          "description": "in fruchtiger Kokos- Currysoße",
+          "price": "1.56€/100g",
           "allergens": [
-            "AW",
-            "B",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Region",
-          "diet": "meat",
-          "title": "Curry Wurst Spezial",
-          "description": "hausgemachte Ketchup-Curry-Soße l Röstzwiebel l Krautsalat l French Fries",
-          "price": "Int 8.70 / Ext 10.70",
-          "allergens": [
-            "B",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Street Food",
-          "diet": "meat",
-          "title": "Geschmorter Hirschgulasch",
-          "description": "Preiselbeer-Rahm-Soße l Rotkraut l Spätzle l Semmelbröselschmelze",
-          "price": "Int 9.50 / Ext 11.50",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
+            "i"
           ]
         },
         {
           "source": "mph",
-          "category": "Quick & Easy",
+          "category": "Vegan/Veggie",
           "diet": "vegetarian",
-          "title": "Asia Bowl",
-          "description": ": Gebratener Pak Choi, Glasnudeln mit Gemüsestreifen, Frühlingsröllchen, Edamame, Sesamöl, Sojasoße, Sweet Chilisoße",
-          "price": "7.50€",
+          "title": "Rote Bete Puffer mit Dipp",
+          "description": "",
+          "price": "1.43€/100g",
           "allergens": [
             "f",
-            "a1",
             "k"
           ]
         },
         {
-          "source": "mph",
-          "category": "Main",
-          "diet": "meat",
-          "title": "Knusprige Hähnchenbrust in Panko-Panade mit Paprika Relish",
-          "description": "",
-          "price": "1.56€/100g",
-          "allergens": [
-            "a1",
-            "c"
-          ]
-        },
-        {
-          "source": "mph",
-          "category": "Vegan/Veggie",
-          "diet": "vegan",
-          "title": "Veganes Dinkel Risotto mit getrockneten Tomaten, Blattspinat und veganem Käse",
-          "description": "",
-          "price": "1.43€/100g",
-          "allergens": [
-            "a1",
-            "f"
-          ]
-        },
-        {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "meat",
+          "diet": "vegetarian",
           "diets": [
             "meat",
             "fish",
@@ -588,111 +449,38 @@
       ]
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "label": "Wed",
-      "fullLabel": "Wednesday, December 9",
+      "fullLabel": "Wednesday, December 16",
       "items": [
-        {
-          "source": "hungry-elk",
-          "category": "Salatbowl",
-          "diet": "vegetarian",
-          "title": "Winterliche Bowl",
-          "description": "Quinoa l Rote Beete l Walddorfsalat l gebackener Mini Camembert l geröstete Kürbiskerne l Honig-Senf-Dressing",
-          "price": "Int 6.90 / Ext 8.90",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Pizza & Pasta",
-          "diet": "vegetarian",
-          "title": "Allgäuer Käsespätzle",
-          "description": "Bergkäse l Zwiebelschmelze l Sahne l kleines Salatbouqet",
-          "price": "Int 6.70 / Ext 8.70",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Region",
-          "diet": "meat",
-          "title": "Geschmorte Kohlroulade",
-          "description": "kräftige Speck-Rahm-Soße l Petersilienkartoffel",
-          "price": "Int 8.70 / Ext 10.70",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Street Food",
-          "diet": "meat",
-          "title": "Saftiger Crispy Chicken Burger",
-          "description": "Lollo Rosso l Tomate l Gurke l gebratene Zwiebel l Kräuter-Senf-Mayonnaise l gebackene Kartoffelscheiben",
-          "price": "Int 10.20 / Ext 12.20",
-          "allergens": [
-            "AW",
-            "B",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "mph",
-          "category": "Quick & Easy",
-          "diet": "vegetarian",
-          "title": "Tagesessen",
-          "description": "",
-          "price": "",
-          "allergens": []
-        },
         {
           "source": "mph",
           "category": "Main",
           "diet": "meat",
-          "title": "Hausgemachte Maultaschen vom Rind mit geschmälzten Zwiebeln und Bratensoße",
-          "description": "",
+          "title": "Schweinelendchen mit",
+          "description": "Champignon- Rahmsoße",
           "price": "1.56€/100g",
           "allergens": [
-            "8",
-            "20",
             "a1",
-            "g",
-            "j",
             "i",
-            "c"
+            "g"
           ]
         },
         {
           "source": "mph",
           "category": "Vegan/Veggie",
           "diet": "vegetarian",
-          "title": "Waldpilze „a la Creme“ in feiner Sahnesoße",
-          "description": "",
+          "title": "Reispfanne mit",
+          "description": "Kirschtomaten und Frühlingslauch, dazu Grillkäse",
           "price": "1.43€/100g",
           "allergens": [
-            "g",
-            "i"
+            "g"
           ]
         },
         {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "meat",
+          "diet": "vegetarian",
           "diets": [
             "meat",
             "fish",
@@ -762,91 +550,20 @@
       ]
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-17",
       "label": "Thu",
-      "fullLabel": "Thursday, December 10",
+      "fullLabel": "Thursday, December 17",
       "items": [
-        {
-          "source": "hungry-elk",
-          "category": "Salatbowl",
-          "diet": "vegetarian",
-          "title": "Winterliche Bowl",
-          "description": "Quinoa l Rote Beete l Walddorfsalat l gebackener Mini Camembert l geröstete Kürbiskerne l Honig-Senf-Dressing",
-          "price": "Int 6.90 / Ext 8.90",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Pizza & Pasta",
-          "diet": "vegetarian",
-          "title": "Allgäuer Käsespätzle",
-          "description": "Bergkäse l Zwiebelschmelze l Sahne l kleines Salatbouqet",
-          "price": "Int 6.70 / Ext 8.70",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Region",
-          "diet": "meat",
-          "title": "Chili con Carne",
-          "description": "Rinderhackfleisch l Bohnen l Paprika l Mais l Reis l Kräuterschmand",
-          "price": "Int 8.50 / Ext 10.50",
-          "allergens": [
-            "B",
-            "J"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Street Food",
-          "diet": "meat",
-          "title": "Paniertes",
-          "description": "Hähnchenbrustschnitzel Paprika-Rahm-Soße l Wellenbandnudeln",
-          "price": "Int 8.90 / Ext 10.90",
-          "allergens": [
-            "AW",
-            "B",
-            "F",
-            "G",
-            "J"
-          ]
-        },
-        {
-          "source": "mph",
-          "category": "Quick & Easy",
-          "diet": "meat",
-          "title": "Streetfood",
-          "description": ": Bacon egg Burger im Sesam Bun mit Rinder Patty, Spiegelei, Bacon und Salat dazu Curley Fries",
-          "price": "8.50€",
-          "allergens": [
-            "a1",
-            "k",
-            "c"
-          ]
-        },
         {
           "source": "mph",
           "category": "Main",
           "diet": "meat",
-          "title": "Puten Steak mit Kräuterbutter und Bratensoße",
-          "description": "",
+          "title": "Hausgemachtes paniertes",
+          "description": "Schnitzel von der Pute mit Bratensoße",
           "price": "1.56€/100g",
           "allergens": [
-            "8",
-            "20",
-            "g",
+            "a1",
+            "c",
             "i"
           ]
         },
@@ -854,8 +571,8 @@
           "source": "mph",
           "category": "Vegan/Veggie",
           "diet": "vegetarian",
-          "title": "Herbstliche Pasta mit cremiger Kürbisrahmsoße & Feta Würfeln",
-          "description": "",
+          "title": "Gemüsequiche mit",
+          "description": "Kräuterquark",
           "price": "1.43€/100g",
           "allergens": [
             "a1",
@@ -867,7 +584,7 @@
         {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "meat",
+          "diet": "vegetarian",
           "diets": [
             "meat",
             "fish",
@@ -946,81 +663,50 @@
       ]
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "label": "Fri",
-      "fullLabel": "Friday, December 11",
+      "fullLabel": "Friday, December 18",
       "items": [
-        {
-          "source": "hungry-elk",
-          "category": "Pizza & Pasta",
-          "diet": "vegetarian",
-          "title": "Bunte Mie Nudel Pfanne",
-          "description": "gebackene Frühlingsrolle l Wok Gemüse l Sprossen l Sweet Chili Soße l geröstete Nüsse",
-          "price": "Int 6.90 / Ext 8.90",
-          "allergens": [
-            "AW",
-            "G",
-            "H",
-            "I",
-            "J",
-            "KK",
-            "KM",
-            "L"
-          ]
-        },
-        {
-          "source": "hungry-elk",
-          "category": "Region",
-          "diet": "fish",
-          "title": "Pangasiusfilet unter der",
-          "description": "Kräuterkruste Rosmarinkartoffel l Karotten-Kraut-Gemüse",
-          "price": "Int 8.90 / Ext 10.90",
-          "allergens": [
-            "AW",
-            "B",
-            "D",
-            "F",
-            "G",
-            "J"
-          ]
-        },
         {
           "source": "mph",
           "category": "Quick & Easy",
           "diet": "vegetarian",
-          "title": "Tagesessen",
+          "title": "daraus )",
           "description": "",
-          "price": "",
+          "price": "1.20€",
           "allergens": []
         },
         {
           "source": "mph",
           "category": "Main",
           "diet": "fish",
-          "title": "Thailändisches rotes Fischcurry mit Kokosmilch und frischem Gemüse",
-          "description": "",
+          "title": "Gebratenes Seeteufel Filet",
+          "description": "an Zitronen- Buttersoße Tagessuppe 1,50€ / Wechselndes",
           "price": "1.56€/100g",
           "allergens": [
             "d",
-            "f"
+            "20",
+            "g",
+            "i"
           ]
         },
         {
           "source": "mph",
           "category": "Vegan/Veggie",
           "diet": "vegetarian",
-          "title": "Gebratene Gnocchi mit Kirschtomaten & Blattspinat an Gorgonzolasoße",
-          "description": "",
+          "title": "Röstitaler mit Gemüse-",
+          "description": "Auflage Salatbuffet (Blattsalat",
           "price": "1.43€/100g",
           "allergens": [
             "a1",
-            "g"
+            "g",
+            "c"
           ]
         },
         {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "meat",
+          "diet": "vegetarian",
           "diets": [
             "meat",
             "fish",
@@ -1099,9 +785,9 @@
       ]
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-19",
       "label": "Sat",
-      "fullLabel": "Saturday, December 12",
+      "fullLabel": "Saturday, December 19",
       "items": [
         {
           "source": "apoteka",
@@ -1199,9 +885,9 @@
       ]
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "label": "Sun",
-      "fullLabel": "Sunday, December 13",
+      "fullLabel": "Sunday, December 20",
       "items": [
         {
           "source": "apoteka",
