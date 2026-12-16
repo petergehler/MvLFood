@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:27:27.126Z",
+  "updatedAt": "2026-12-16T02:23:50.731Z",
   "week": "2026-W51",
   "sources": {
     "hungry-elk": {
@@ -7,7 +7,7 @@
       "shortName": "HE",
       "kind": "restaurant",
       "url": "https://stollsteimer.de/restaurants/the-hungry-elk/",
-      "menuUrl": "https://stollsteimer.de/easy-pdf-restaurant-menu/menu-files/menu-thehungryelk.pdf?cb=12977",
+      "menuUrl": "https://stollsteimer.de/easy-pdf-restaurant-menu/menu-files/menu-thehungryelk.pdf?cb=15334",
       "logo": "data/images/logos/hungry-elk-logo.png",
       "openingHours": {
         "days": [
@@ -253,6 +253,63 @@
       "fullLabel": "Monday, December 14",
       "items": [
         {
+          "source": "hungry-elk",
+          "category": "Salatbowl",
+          "diet": "meat",
+          "title": "American Bowl",
+          "description": "Chicken Wings l Cole Slaw l Eisbergsalat l Tex-Mex-Salat mit Kartoffelwürfel l Baguette",
+          "price": "Int 7.20 / Ext 9.20",
+          "allergens": [
+            "AW",
+            "B",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Pizza & Pasta",
+          "diet": "meat",
+          "title": "Hausgemachte Lasagne",
+          "description": "Rinderhackfleisch l Tomatensoße l Gemüsewürfel l kleines Salatbouqet",
+          "price": "Int 8.70 / Ext 10.70",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Region",
+          "diet": "meat",
+          "title": "Saftiges Rahmgeschnetzeltes",
+          "description": "vom Schwein Paprika-Rahm-Soße l Rösti l grüne Bohnen",
+          "price": "Int 8.50 / Ext 10.50",
+          "allergens": [
+            "AW",
+            "B",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Street Food",
+          "diet": "vegan",
+          "title": "Vegane Maultaschen",
+          "description": "Champignons-Creme-Soße l Gemüsestreifen l Tomatenwürfel l junger Spinat",
+          "price": "Int 6.70 / Ext 8.70",
+          "allergens": [
+            "AW",
+            "G",
+            "I",
+            "J"
+          ]
+        },
+        {
           "source": "mph",
           "category": "Main",
           "diet": "meat",
@@ -279,7 +336,7 @@
         {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "vegetarian",
+          "diet": "meat",
           "diets": [
             "meat",
             "fish",
@@ -354,6 +411,60 @@
       "fullLabel": "Tuesday, December 15",
       "items": [
         {
+          "source": "hungry-elk",
+          "category": "Salatbowl",
+          "diet": "meat",
+          "title": "American Bowl",
+          "description": "Chicken Wings l Cole Slaw l Eisbergsalat l Tex-Mex-Salat mit Kartoffelwürfel l Baguette",
+          "price": "Int 7.20 / Ext 9.20",
+          "allergens": [
+            "AW",
+            "B",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Pizza & Pasta",
+          "diet": "meat",
+          "title": "Ofenfrische Chicken Pizza",
+          "description": "Hähnchenbrust in Barbecue Marinade l Brokkoli l Mais l Rote Zwiebel",
+          "price": "Int 8.20 / Ext 10.20",
+          "allergens": [
+            "AW",
+            "B",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Region",
+          "diet": "meat",
+          "title": "Hausgemachte Lasagne",
+          "description": "Rinderhackfleisch l Tomatensoße l Gemüsewürfel l kleines Salatbouqet",
+          "price": "Int 8.70 / Ext 10.70",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Street Food",
+          "diet": "vegan",
+          "title": "Cremiges Kürbis-Zucchini-Curry",
+          "description": "Currysoße l Basmati Reis l Sojasprossen l Kokoscreme",
+          "price": "Int 6.70 / Ext 8.70",
+          "allergens": [
+            "I",
+            "J"
+          ]
+        },
+        {
           "source": "mph",
           "category": "Main",
           "diet": "meat",
@@ -379,7 +490,7 @@
         {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "vegetarian",
+          "diet": "meat",
           "diets": [
             "meat",
             "fish",
@@ -454,6 +565,63 @@
       "fullLabel": "Wednesday, December 16",
       "items": [
         {
+          "source": "hungry-elk",
+          "category": "Salatbowl",
+          "diet": "vegan",
+          "title": "Asia Bowl",
+          "description": "Glasnudelsalat l Rohkostsalate l Sojasprossen l Sweet-Chili-Soße mini Frühlingsrollen",
+          "price": "Int 6.90 / Ext 8.90",
+          "allergens": [
+            "AW",
+            "G",
+            "H",
+            "I",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Pizza & Pasta",
+          "diet": "meat",
+          "title": "Penne Pollo e Spinaci",
+          "description": "saftiges Pollo Fino l Blattspinat l Käse-Sahne-Soße l Tomatenwürfel",
+          "price": "Int 8.70 / Ext 10.70",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Region",
+          "diet": "vegetarian",
+          "title": "Vegetarische Paella",
+          "description": "gelber Reis l Erbsen l Karotten l Zwiebel l Paprika l Brokkoli l Aioli",
+          "price": "Int 6.50 / Ext 8.50",
+          "allergens": [
+            "B",
+            "I",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Street Food",
+          "diet": "meat",
+          "title": "Saftiger Onion-Bomb-Burger",
+          "description": "Rinderpatty l Cole Slaw l Lollo Rosso l Tomate l Gewürzgurken l gebackene Zwiebelringe l Schafskäse-Rucola-Dip l Spiralkartoffel",
+          "price": "Int 10.20 / Ext 12.20",
+          "allergens": [
+            "AW",
+            "B",
+            "G",
+            "J"
+          ]
+        },
+        {
           "source": "mph",
           "category": "Main",
           "diet": "meat",
@@ -480,7 +648,7 @@
         {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "vegetarian",
+          "diet": "meat",
           "diets": [
             "meat",
             "fish",
@@ -555,6 +723,64 @@
       "fullLabel": "Thursday, December 17",
       "items": [
         {
+          "source": "hungry-elk",
+          "category": "Salatbowl",
+          "diet": "vegan",
+          "title": "Asia Bowl",
+          "description": "Glasnudelsalat l Rohkostsalate l l Sojasprossen l Sweet-Chili-Soße l mini Frühlingsrollen",
+          "price": "Int 6.90 / Ext 8.90",
+          "allergens": [
+            "AW",
+            "G",
+            "H",
+            "I",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Pizza & Pasta",
+          "diet": "vegetarian",
+          "title": "Vegetarische Paella",
+          "description": "gelber Reis l Erbsen l Karotten l Zwiebel l Paprika l Brokkoli l Aioli",
+          "price": "Int 6.50 / Ext 8.50",
+          "allergens": [
+            "B",
+            "I",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Region",
+          "diet": "meat",
+          "title": "Saftiger Kassler aus dem Ofen",
+          "description": "Bratensoße l Sauerkraut l Schupfnudeln",
+          "price": "Int 8.70 / Ext 10.70",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Street Food",
+          "diet": "meat",
+          "title": "Bayrisches Putenschnitzel",
+          "description": "Meerrettich-Senf-Soße l gebackene Kartoffelscheiben l gebratener Blumenkohl",
+          "price": "Int 8.90 / Ext 10.90",
+          "allergens": [
+            "AW",
+            "B",
+            "F",
+            "G",
+            "J"
+          ]
+        },
+        {
           "source": "mph",
           "category": "Main",
           "diet": "meat",
@@ -584,7 +810,7 @@
         {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "vegetarian",
+          "diet": "meat",
           "diets": [
             "meat",
             "fish",
@@ -668,9 +894,38 @@
       "fullLabel": "Friday, December 18",
       "items": [
         {
+          "source": "hungry-elk",
+          "category": "Pizza & Pasta",
+          "diet": "vegetarian",
+          "title": "Cremiges Pilz-Risotto",
+          "description": "Waldpilze l Champignons l Lauch l Karottenwürfel l Parmesan",
+          "price": "Int 6.90 / Ext 8.90",
+          "allergens": [
+            "AW",
+            "B",
+            "G",
+            "J"
+          ]
+        },
+        {
+          "source": "hungry-elk",
+          "category": "Region",
+          "diet": "fish",
+          "title": "Rabas Empanadas ( frittierte",
+          "description": "Tintenfischstücke) Rote Mojo l Knoblauch-Kräuter-Dip l Wedges l kleiner Beilagensalat",
+          "price": "Int 8.70 / Ext 10.70",
+          "allergens": [
+            "AW",
+            "B",
+            "D",
+            "G",
+            "J"
+          ]
+        },
+        {
           "source": "mph",
           "category": "Quick & Easy",
-          "diet": "vegetarian",
+          "diet": "meat",
           "title": "daraus )",
           "description": "",
           "price": "1.20€",
@@ -706,7 +961,7 @@
         {
           "source": "yellow-donkey",
           "category": "Pita",
-          "diet": "vegetarian",
+          "diet": "meat",
           "diets": [
             "meat",
             "fish",
